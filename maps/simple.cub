@@ -1,0 +1,19 @@
+NO ./textures/xpm/north_rock.xpm
+SO ./textures/xpm/south_rock.xpm
+EA ./textures/xpm/east_rock.xpm
+WE ./textures/xpm/west_rock.xpm
+
+C 20,20,45
+F 21,32,11
+
+1111
+1001111111111
+1100000000001
+1000000000001
+10001111110011
+10001000010001
+10N01000010001
+10001000000001
+10001111110011
+1000001111111
+1111111
